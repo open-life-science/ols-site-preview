@@ -6,8 +6,8 @@
 </description>
     <link>https://we-are-ols.org//ols-site-preview/1277/</link>
     <atom:link href="https://we-are-ols.org//ols-site-preview/1277/feed.xml" rel="self" type="application/rss+xml"/>
-    <pubDate>Wed, 09 Dec 2026 15:58:54 +0000</pubDate>
-    <lastBuildDate>Wed, 09 Dec 2026 15:58:54 +0000</lastBuildDate>
+    <pubDate>Wed, 09 Dec 2026 22:20:25 +0000</pubDate>
+    <lastBuildDate>Wed, 09 Dec 2026 22:20:25 +0000</lastBuildDate>
     <generator>Jekyll v4.3.2</generator>
     
       <item>
@@ -100,8 +100,10 @@
 &lt;h2 id=&quot;light-that-keeps-travelling&quot;&gt;Light that keeps travelling&lt;/h2&gt;
 
 &lt;div class=&quot;columns is-mobile is-centered&quot;&gt;
-  &lt;div class=&quot;column is-half&quot;&gt;
-     &lt;img alt=&quot;Cute drawing of an astronaut cat gifted to us by one of the cohort participants. Gomes de Sousa, A. L. (2026). Rocat [Graphic]. Zenodo. https://doi.org/10.5281/zenodo.21460292&quot; src=&quot;/ols-site-preview/1277/images/2026-12-08-Nebula-wrapup-rocat.png&quot; /&gt;
+&lt;div class=&quot;column is-half&quot;&gt;
+
+    &lt;p&gt;&lt;img src=&quot;/ols-site-preview/1277/images/2026-12-08-Nebula-wrapup-rocat.png&quot; alt=&quot;Cute drawing of an astronaut cat gifted to us by one of the cohort participants. Gomes de Sousa, A. L. (2026). Rocat [Graphic]. Zenodo. https://doi.org/10.5281/zenodo.21460292&quot; /&gt;&lt;/p&gt;
+
   &lt;/div&gt;
 &lt;/div&gt;
 
