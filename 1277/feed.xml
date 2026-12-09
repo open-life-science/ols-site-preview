@@ -6,8 +6,8 @@
 </description>
     <link>https://we-are-ols.org//ols-site-preview/1277/</link>
     <atom:link href="https://we-are-ols.org//ols-site-preview/1277/feed.xml" rel="self" type="application/rss+xml"/>
-    <pubDate>Wed, 09 Dec 2026 15:12:35 +0000</pubDate>
-    <lastBuildDate>Wed, 09 Dec 2026 15:12:35 +0000</lastBuildDate>
+    <pubDate>Wed, 09 Dec 2026 15:40:44 +0000</pubDate>
+    <lastBuildDate>Wed, 09 Dec 2026 15:40:44 +0000</lastBuildDate>
     <generator>Jekyll v4.3.2</generator>
     
       <item>
@@ -99,7 +99,11 @@
 
 &lt;h2 id=&quot;light-that-keeps-travelling&quot;&gt;Light that keeps travelling&lt;/h2&gt;
 
-&lt;p&gt;&lt;img src=&quot;/ols-site-preview/1277/images/2026-12-08-Nebula-wrapup-rocat.png&quot; alt=&quot;Cute drawing of an astronaut cat gifted to us by one of the cohort participants. Gomes de Sousa, A. L. (2026). Rocat [Graphic]. Zenodo. https://doi.org/10.5281/zenodo.21460292&quot; /&gt;&lt;/p&gt;
+&lt;div class=&quot;columns is-mobile is-centered&quot;&gt;
+  &lt;div class=&quot;column is-half&quot;&gt;
+     &amp;lt;img alt=&quot;Cute drawing of an astronaut cat gifted to us by one of the cohort participants. Gomes de Sousa, A. L. (2026). Rocat [Graphic]. Zenodo. https://doi.org/10.5281/zenodo.21460292&quot; src=/ols-site-preview/1277/images/2026-12-08-Nebula-wrapup-rocat.png&quot;&amp;gt;
+  &lt;/div&gt;
+&lt;/div&gt;
 
 &lt;p&gt;Running Nebula gave us the opportunity to document our process and celebrate everything our participants accomplished. Below you will find the documents, guides and recordings from all the cohorts, openly available for anyone to reuse.&lt;/p&gt;
 
