@@ -6,9 +6,225 @@
 </description>
     <link>https://we-are-ols.org//ols-site-preview/1279/</link>
     <atom:link href="https://we-are-ols.org//ols-site-preview/1279/feed.xml" rel="self" type="application/rss+xml"/>
-    <pubDate>Fri, 11 Dec 2026 03:45:18 +0000</pubDate>
-    <lastBuildDate>Fri, 11 Dec 2026 03:45:18 +0000</lastBuildDate>
+    <pubDate>Mon, 14 Dec 2026 20:03:04 +0000</pubDate>
+    <lastBuildDate>Mon, 14 Dec 2026 20:03:04 +0000</lastBuildDate>
     <generator>Jekyll v4.3.2</generator>
+    
+      <item>
+        <title>Seeds, systems and the people in between: OLS in 2026</title>
+        <description>&lt;p&gt;2026 was a busy year for OLS with many of our projects being in their final months and the team figuring out what we want to sustain in the future.&lt;/p&gt;
+
+&lt;p&gt;We started the year with a growing team, a new FSC manager and a Fellow joining us to support our Nebula cohorts. We planned to deliver our final Nebula cohorts, pilot the first Seeds2Systems pilots, adapt our Open Seeds material for Institute for Research Software (formerly the Software Sustainability Institute) Fellows and get the OSPARK bootcamps off the ground: this was the first time for us delivering 4! different curricula in one year. In addition to the training, we also planned to create more infrastructure to support our fiscally sponsored communities.&lt;/p&gt;
+
+&lt;p&gt;2026 was the first full year the two of us worked together as Co-Executive Directors and it turns out, shared leadership is hard! It took us a while to get processes right and with so many activities scheduled for the year, it impacted the team when we got it wrong and tried to deliver too many things at once!&lt;/p&gt;
+
+&lt;p&gt;This year, we wanted the people doing the work to tell the story. Below, each member of the OLS team shares what they worked on, what they’re proud of, and what they learned along the way.&lt;/p&gt;
+
+&lt;p&gt;— Yo Yehudi and Patricia Herterich, co-executive directors&lt;/p&gt;
+
+&lt;h2 id=&quot;2026-at-a-glance&quot;&gt;2026 at a glance&lt;/h2&gt;
+
+&lt;table&gt;
+  &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th style=&quot;text-align: left&quot;&gt;Pillar&lt;/th&gt;
+      &lt;th style=&quot;text-align: left&quot;&gt;Highlight&lt;/th&gt;
+    &lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td style=&quot;text-align: left&quot;&gt;Training and mentoring&lt;/td&gt;
+      &lt;td style=&quot;text-align: left&quot;&gt;8 cohorts and more than 300 trainees.&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td style=&quot;text-align: left&quot;&gt;Research on open&lt;/td&gt;
+      &lt;td style=&quot;text-align: left&quot;&gt;Seeds to Systems and OSPARK: what does it take to sustain and communicate open projects?&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td style=&quot;text-align: left&quot;&gt;Open Incubator&lt;/td&gt;
+      &lt;td style=&quot;text-align: left&quot;&gt;[RCM Co-op](https://www.rcmcooperative.com/), [RSE AUNZ](https://rse-aunz.org/), [rainbowR](https://rainbowr.org/), Jyoti Bhogal (incubating [RSE Asia](https://rse-asia.github.io/RSE_Asia/)), [Open Science Retreat](https://open.science-retreat.org/)&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td style=&quot;text-align: left&quot;&gt;The team&lt;/td&gt;
+      &lt;td style=&quot;text-align: left&quot;&gt;A growing team (including an OLS baby!) and a wonderful bunch of short term consultants to support us with additional capacity in their expert areas.&lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;
+
+&lt;p&gt;Some of the milestones along the way:&lt;/p&gt;
+
+&lt;h2 id=&quot;training-and-mentoring&quot;&gt;Training and mentoring&lt;/h2&gt;
+
+&lt;p&gt;&lt;em&gt;We’re back in cohort-land! Across our programs, we trained more than 300 people in 2026.&lt;/em&gt;&lt;/p&gt;
+
+&lt;h3 id=&quot;nebula-ospark-and-seeds-to-systems-refreshing-our-training-and-mentoring-suite&quot;&gt;Nebula, OSPARK and Seeds to Systems: refreshing our training and mentoring suite&lt;/h3&gt;
+
+&lt;p&gt;&lt;em&gt;By Gracielle Higino, Senior Resident Fellow&lt;/em&gt;&lt;/p&gt;
+
+&lt;p&gt;2026 brought a refreshing transformation to our training suite. We &lt;a href=&quot;/ols-site-preview/1279/posts/2026/12/08/Nebula-wrapup/&quot;&gt;concluded the Nebula program with two final cohorts and a total of 47 graduates and 71 participants only this year&lt;/a&gt;, which required full-time dedication from our team from March to July, and which brought a sense of success and full-circle to our team. We have also delivered &lt;a href=&quot;/ols-site-preview/1279/posts/2026/07/21/ssi-cohort-training/&quot;&gt;a cohort of Open Seeds in collaboration with RCM Cooperative to the Institute for Research Software’s Fellowship program&lt;/a&gt;. This cohort was tailored to this Fellowship program and it showed how flexible our programs can be while maintaining its core values and ideas. But the bright star of our program was the launch of &lt;a href=&quot;/ols-site-preview/1279/seeds-to-systems/&quot;&gt;Seeds to System&lt;/a&gt;, our new training program focused on sustainability of open projects. The first cohort is still running with 57 participants from 16 countries and is scheduled to graduate in February 2027. This is the result of one of our research streams led by the brilliant Irene Ramos and Riva Quiroga, and it starts a new chapter in our history. We have also delivered three cohorts of &lt;a href=&quot;https://oscars-project.eu/projects/ospark-bootcamp-open-science-promotion-and-advocacy-research-knowledge-bootcamp&quot;&gt;OSPARK (Open Science Promotion and Advocacy for Research Knowledge) in collaboration with the Digital Research Academy, with support from the OSCARS project,&lt;/a&gt; helping more than 100 trainees to develop better communication plans for their open projects. This was also a very exciting development of another research stream, wonderfully steered by Bethan Iley (more about OSPARK research below).&lt;/p&gt;
+
+&lt;p&gt;What I’m most proud of is the coordinated effort we constantly make to improve our training, always with transparency, a lot of conversations and documentation and with the participant in mind. I’m happy that we concluded Nebula and published a report about it, and that our training suite is expanding beyond projects set up to sustainability and communication, which I feel is a very important conversation the open community must have at all times. This is also evident in OSPARK’s iterative approach, in which feedback from one Bootcamp was used to adjust the next. I think this all shows that we have achieved a level of maturity that only makes OLS stronger.&lt;/p&gt;
+
+&lt;p&gt;&lt;img src=&quot;/ols-site-preview/1279/images/2026-12-15-ols-annual-report-2026-ospark.jpg&quot; alt=&quot;Group of people in front of an old building during daytime.&quot; /&gt;&lt;br /&gt;
+&lt;em&gt;Source: https://www.linkedin.com/posts/our-first-ospark-bootcamp-is-coming-to-an-ugcPost-7453409334207787008-Kpn8/&lt;/em&gt;&lt;/p&gt;
+
+&lt;p&gt;With this work throughout 2026 I’ve learned a lot with the whole team. Probably the most important thing was to value the history of an organization and the importance of documentation for this to be possible. At OLS we are constantly re-questioning our decisions not because we’re insecure about them, but because our social, political and technological contexts change and we need to reevaluate if what we’re doing makes sense now, just so we do not incur in errors with our community that could be preventable.&lt;/p&gt;
+
+&lt;p&gt;For next year, I hope we will continue to build on the foundations we laid out this year, while growing with purpose with our sister organizations. We have big plans for the next few years with a lot of great collaborations and alliances being formed, and we hope to see you involved! Oh, and Sara will be back leading our training program and community engagement! We all missed her, so that’s exciting!&lt;/p&gt;
+
+&lt;h2 id=&quot;research&quot;&gt;Research&lt;/h2&gt;
+
+&lt;p&gt;&lt;em&gt;We branched out of project initiation into sustainability and outreach of open projects and communities.&lt;/em&gt;&lt;/p&gt;
+
+&lt;h3 id=&quot;seeds-to-systems-learning-together-what-makes-open-projects-sustainable&quot;&gt;Seeds to Systems: learning together what makes open projects sustainable&lt;/h3&gt;
+
+&lt;p&gt;&lt;em&gt;By Irene &amp;amp; Riva, Research Fellows&lt;/em&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;What you worked on this year:&lt;/strong&gt; Understanding what open research projects and communities need to sustain their work over time, including what they need to have in place to be ready when a funding opportunity comes up. We used the leverage points framework (Meadows, 1999) to reflect on the places where a change can make a real difference to a project’s sustainability, and to work out which of them a training curriculum could address. We tested some of these ideas with the community in two consultation workshops.&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;What you’re proudest of:&lt;/strong&gt; The curriculum for the Seeds to Systems pilot cohort, which brings together a year of research and community conversations.&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;What you learned:&lt;/strong&gt; Many challenges that look like funding problems are really about a community’s organisational infrastructure, such as how decisions are made, where knowledge is kept, how volunteer work is recognised and how collaborations are built.&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;A moment that stuck with you&lt;/strong&gt;: Something that came up in the community consultation workshops was how valuable it is to bring different projects together to talk. We’d love to be able to facilitate more spaces where communities can meet and learn from each other.&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Next year:&lt;/strong&gt; Wrapping up the cohort, looking at how the pilot went and using what we learn in future iterations of the programme.&lt;/p&gt;
+
+&lt;h3 id=&quot;ospark-investigating-outreach-needs-and-practices&quot;&gt;OSPARK: Investigating outreach needs and practices&lt;/h3&gt;
+
+&lt;p&gt;&lt;em&gt;By Bethan, OSPARK Coordinator&lt;/em&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;What you worked on this year:&lt;/strong&gt; Alongside the aforementioned training, OSPARK has involved a research project. This year we’ve conducted a series of focus groups to investigate current outreach practices in open research initiatives, as well as identify the support needed to do them better. We’re also finishing up an evaluation of the OSPARK Bootcamp training programme.&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;What you’re proudest of:&lt;/strong&gt; We’re still working on research outputs, but I’m super proud of the Bootcamps themselves! Delivering training cohorts with in-person components in three different countries is no easy feat. The team did so well!&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;What you learned:&lt;/strong&gt; Survey fatigue is a real issue! We tried to survey outreach practices in open research to get a broader dataset than the focus groups would allow us. Over 1,000 people saw the advertisement but only 9 responded, so we had to drop it.&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;A moment that stuck with you:&lt;/strong&gt; There were moments in the focus groups where participants said they wanted something from training, and they were describing the OSPARK Bootcamp. It was lovely to be reminded that what you’re doing is needed.&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Next year:&lt;/strong&gt; OSPARK is wrapping up, so we’ll be trying to get our research published!&lt;/p&gt;
+
+&lt;h2 id=&quot;open-incubator-and-fiscal-sponsorship-supporting-communities-in-the-uk-asia-australia-latin-america-and-africa&quot;&gt;Open Incubator and Fiscal Sponsorship: supporting communities in the UK, Asia-Australia, Latin America and Africa&lt;/h2&gt;
+
+&lt;p&gt;&lt;em&gt;Ongoing communities and short-term support made our fiscal sponsorship programme shine this year!&lt;/em&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;em&gt;By Laura Carter, Fiscally Sponsored Community Manager&lt;/em&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;What you worked on this year&lt;/strong&gt;: In 2026 we supported ongoing communities of research community managers and software engineers (&lt;a href=&quot;https://www.rcmcooperative.com/&quot;&gt;RCM Co-op&lt;/a&gt; and &lt;a href=&quot;https://rse-aunz.org/&quot;&gt;RSE AUNZ&lt;/a&gt;), but we have also expanded to welcome Incubation Fellows who are building open research communities. &lt;a href=&quot;/ols-site-preview/1279/open-incubator/fiscal-hosting/&quot;&gt;You can read more about their stories in our webpage&lt;/a&gt;!&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;What you’re proudest of&lt;/strong&gt;: Seeing rainbowR become its own independent organisation: looking forward to seeing more conferences and activities in future!&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;What you learned&lt;/strong&gt;: &lt;a href=&quot;/ols-site-preview/1279/posts/2026/11/01/one-year-fsc-programme/&quot;&gt;During my first year in this position&lt;/a&gt;, I learned that running a programme of fiscally sponsored projects can feel a bit like working in 3-4 early-stage startups at the same time. And there is always more documentation to do!&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;A moment that stuck with you:&lt;/strong&gt; When we made friends with a goat at OLS’s annual staff retreat.&lt;/p&gt;
+
+&lt;p&gt;&lt;img src=&quot;/ols-site-preview/1279/images/2026-12-15-ols-annual-report-2026-goat.jpg&quot; alt=&quot;A tan-and-white goat peers through a wire fence in a grassy farm enclosure.&quot; /&gt;&lt;br /&gt;
+&lt;em&gt;Dr. Goat being friendly. Credit: Gracielle Higino, 2026&lt;/em&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Next year:&lt;/strong&gt; I’m hoping to bring on board some more projects - for one-off events, transitioning to independent organisations, or long-running partnerships. If &lt;a href=&quot;/ols-site-preview/1279/open-incubator.html&quot;&gt;that might be something you find useful&lt;/a&gt;, email fsc@we-are-ols.org.&lt;/p&gt;
+
+&lt;h2 id=&quot;keeping-ols-running&quot;&gt;Keeping OLS running&lt;/h2&gt;
+
+&lt;p&gt;&lt;em&gt;Between increasing demands, we thrived at optimizing our workflows.&lt;/em&gt;&lt;/p&gt;
+
+&lt;h3 id=&quot;technical-infrastructure-keeping-up-with-ols&quot;&gt;Technical infrastructure: keeping up with OLS&lt;/h3&gt;
+
+&lt;p&gt;&lt;em&gt;By Riva, The Tech Stuff Person&lt;/em&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;What you worked on this year&lt;/strong&gt;: like many projects that start with one focused activity, the OLS website was built around the Open Seeds mentoring and training program. This year, the focus was to start making our infrastructure less Open Seeds-centred and more flexible, so it can also hold everything else OLS does.&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;What you’re proudest of&lt;/strong&gt;: the accessibility audit of the website by Anna e só and Sage Sharp. We still need to implement their recommendations, but we’ve started. I’m also proud of the workflows we created or updated to reduce repetitive manual tasks, so the team can spend their time where it’s most needed.&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;What you learned&lt;/strong&gt;: behind every technical decision there’s a story, and in OLS is usually “Yo knows why.” But “ask Yo” isn’t a documentation strategy, even if it actually works. After all, we can’t rule out the possibility that Yo might win the lottery and never look back! 😅&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Next year:&lt;/strong&gt; keep making our infrastructure more adaptable to the different things OLS does, and make our website more accessible and better at reaching a broader audience.&lt;/p&gt;
+
+&lt;h3 id=&quot;finance-adjusting-to-increased-demand&quot;&gt;Finance: Adjusting to increased demand&lt;/h3&gt;
+
+&lt;p&gt;&lt;em&gt;By Bethan, Finance Manager&lt;/em&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;What you worked on this year:&lt;/strong&gt; My finance work is largely routine - issuing invoices, making payments, and ensuring our receipts and documentation are in order. This year, I’ve worked with FSCs more, which was wonderful but also meant increased demand. Adapting to that demand has been difficult but we’re getting there!&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;What you’re proudest of:&lt;/strong&gt; Setting up a simple yet relatively comprehensive cashflow spreadsheet for FSCs. It got a compliment in January and I’m still riding that high!!&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;What you learned:&lt;/strong&gt; It’s easy for processes and documentation to slip under pressure, but that’s when they’re most helpful. What adds two minutes now might save 15 minutes down the road.&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Next year:&lt;/strong&gt; I’m determined to improve our CRM setup!&lt;/p&gt;
+
+&lt;h2 id=&quot;thank-you&quot;&gt;Thank you&lt;/h2&gt;
+
+&lt;p&gt;None of this would be possible without the people around OLS. Our thanks go to:&lt;/p&gt;
+
+&lt;ul&gt;
+  &lt;li&gt;Our mentors, experts, facilitators and participants.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Our partners and collaborators:&lt;/strong&gt; Joyce Kao, Heidi Seibold, Danny Garside and Ankita Dolai at &lt;a href=&quot;https://digital-research.academy/&quot;&gt;DRA&lt;/a&gt;; Mel Imming at &lt;a href=&quot;https://www.immingimpact.eu/&quot;&gt;Imming Impact&lt;/a&gt;; &lt;a href=&quot;https://libguides.qub.ac.uk/openaccess/team&quot;&gt;Open Research Team&lt;/a&gt; at Queen’s University Belfast; &lt;a href=&quot;https://www.osc.uni-muenchen.de&quot;&gt;LMU Open Science Center;&lt;/a&gt; &lt;a href=&quot;https://reproducibilitynetwork.de/&quot;&gt;German Reproducibility Network&lt;/a&gt;; &lt;a href=&quot;https://www.openinnovationlifesciences.com/&quot;&gt;OILS (Open Innovation in Life Sciences);&lt;/a&gt; &lt;a href=&quot;https://www.crs.uzh.ch/en.html&quot;&gt;CRS (Center for Reproducible Science and Research Synthesis);&lt;/a&gt; &lt;a href=&quot;https://www.lifescience-zurich.uzh.ch/en.html&quot;&gt;Life Science Zurich&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;Oscar Seip and Shoaib Sufi at the Institute for Research Software&lt;/li&gt;
+  &lt;li&gt;Saskia Lawson-Tovey and Xènia Pérez Sitjà from PeerLadder&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Our funders and supporters:&lt;/strong&gt; &lt;a href=&quot;https://oscars-project.eu/&quot;&gt;Open Science Clusters’ Action for Research and Society (OSCARS) project&lt;/a&gt; (funded by the European Commission’s Horizon Europe Research and Innovation programme under grant agreement No. 101129751); &lt;a href=&quot;https://www.snf.ch/en&quot;&gt;Swiss National Science Foundation&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Our fiscally sponsored communities, Incubation Fellows and partners:&lt;/strong&gt; RCM Co-op, RSE AUNZ, Digital Research Academy, rainbowR, RSE Asia Association.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Our departing team members&lt;/strong&gt;: Camille Gonzalez left us this year after providing us with great administrative support for several years. We’d also like to thank Justyna Nowak for working with us from February to April and exploring different business opportunities.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3 id=&quot;what-our-community-has-to-say&quot;&gt;What our community has to say&lt;/h3&gt;
+
+&lt;p&gt;&lt;strong&gt;What they are thankful for…&lt;/strong&gt;&lt;/p&gt;
+
+&lt;blockquote&gt;
+  &lt;p&gt;I have had the pleasure of meeting so many OLS community members in person this year, and it has been wonderful connecting, sharing laughter and exchanging knowledge. OLS is such a special community, and I am grateful to have been part of it for over five years.&lt;/p&gt;
+&lt;/blockquote&gt;
+
+&lt;blockquote&gt;
+  &lt;p&gt;It really warms my heart how engaged this community is! It was not rare the moments that I felt that I belong here. I am grateful for all the work that OLS puts up to keep this engine running, to make sure that everyone is included, and to prioritise people.&lt;/p&gt;
+&lt;/blockquote&gt;
+
+&lt;blockquote&gt;
+  &lt;p&gt;It’s nice to know you all have my back even when life is tough. &amp;lt;3 thanks all.&lt;/p&gt;
+&lt;/blockquote&gt;
+
+&lt;p&gt;&lt;strong&gt;What they are looking forward to in our community next year:&lt;/strong&gt;&lt;/p&gt;
+
+&lt;blockquote&gt;
+  &lt;p&gt;More funding, bigger ideas, and the resources to make things happen.&lt;/p&gt;
+&lt;/blockquote&gt;
+
+&lt;blockquote&gt;
+  &lt;p&gt;I hope we get more cohort trainings next year! They are really fun!&lt;/p&gt;
+&lt;/blockquote&gt;
+
+&lt;blockquote&gt;
+  &lt;p&gt;Here’s for a year of unity, pride, and inclusion.&lt;/p&gt;
+&lt;/blockquote&gt;
+
+&lt;h2 id=&quot;looking-ahead-to-2027&quot;&gt;Looking ahead to 2027&lt;/h2&gt;
+
+&lt;p&gt;2027 will bring new exciting opportunities for us and the wider community. We’ll announce more details early in the year, so keep an eye out for that. What we can tell you about already is&lt;/p&gt;
+
+&lt;ul&gt;
+  &lt;li&gt;Seeds to Systems graduations will happen in February and we’re super excited to wrap up our first cohort, reflect and see what future iterations might look like.&lt;/li&gt;
+  &lt;li&gt;That we will continue our work with the Institute for Research Software supporting the Mentoring Programme for their Fellows and exploring cohort training opportunities further.&lt;/li&gt;
+  &lt;li&gt;That we have plenty of ideas to support our FSCs more.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h2 id=&quot;stay-in-touch&quot;&gt;Stay in touch&lt;/h2&gt;
+
+&lt;p&gt;OLS is a community effort and cohort calls as well as our weekly co-working sessions are the highlights of our work weeks. We hope to see many of you in one of them next year!&lt;/p&gt;
+
+&lt;ul&gt;
+  &lt;li&gt;Subscribe to our &lt;a href=&quot;https://openlifescience.civicrm.org/civicrm/newsletter&quot;&gt;newsletter&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;Follow us on &lt;a href=&quot;https://www.linkedin.com/company/openlifesci&quot;&gt;LinkedIn&lt;/a&gt; and &lt;a href=&quot;https://www.youtube.com/@OpenLifeSci&quot;&gt;YouTube&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;Until then, we hope you all can enjoy a restful break to close out this year and we see you full of energy in 2027!&lt;/p&gt;
+
+&lt;p&gt;— Yo Yehudi, Patricia Herterich and the OLS team&lt;/p&gt;
+
+</description>
+        <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+        <link>https://we-are-ols.org//ols-site-preview/1279/posts/2026/12/14/ols-annual-report-2026/</link>
+        <guid isPermaLink="true">https://we-are-ols.org//ols-site-preview/1279/posts/2026/12/14/ols-annual-report-2026/</guid>
+        
+        
+      </item>
     
       <item>
         <title>Wrapping up our Open Science star nursery programme Nebula</title>
@@ -689,106 +905,6 @@ These conversations also left us with some open questions:&lt;/p&gt;
         <pubDate>Tue, 13 Oct 2026 00:00:00 +0000</pubDate>
         <link>https://we-are-ols.org//ols-site-preview/1279/posts/2026/10/13/ols-journal-club-ladder-of-citizen-participation/</link>
         <guid isPermaLink="true">https://we-are-ols.org//ols-site-preview/1279/posts/2026/10/13/ols-journal-club-ladder-of-citizen-participation/</guid>
-        
-        
-      </item>
-    
-      <item>
-        <title>OLS Spotlight 🔦 Sara Villa</title>
-        <description>&lt;p&gt;The spotlights of this month are all turned to Sara Villa, our Training and Community lead! She’s the happy face behind our warm Slack messages, training onboarding sessions, and our &lt;a href=&quot;https://openlifescience.civicrm.org/civicrm/newsletter&quot;&gt;newsletter Roots&lt;/a&gt;.&lt;/p&gt;
-
-&lt;h3 id=&quot;meet-sara&quot;&gt;Meet Sara!&lt;/h3&gt;
-
-&lt;div class=&quot;columns&quot;&gt;
-  &lt;div class=&quot;column is-3&quot;&gt;
-    &lt;p&gt;&lt;img src=&quot;/ols-site-preview/1279/images/silly_sara_villa.png&quot; alt=&quot;Sara is wearing headphones and colorful clothing, standing among tropical plants and pink flowers in a greenhouse, holding a smartphone.&quot; /&gt;&lt;/p&gt;
-  &lt;/div&gt;
-  &lt;div class=&quot;column&quot;&gt;
-
-    &lt;p&gt;&lt;em&gt;Name: Sara Villa&lt;/em&gt;&lt;/p&gt;
-
-    &lt;p&gt;&lt;em&gt;Role in OLS: Training and Community Lead&lt;/em&gt;&lt;/p&gt;
-
-    &lt;p&gt;&lt;em&gt;Contact if people want to have a chat? sara [at] we-are-ols.org or drop me a Slack message!&lt;/em&gt;&lt;/p&gt;
-
-    &lt;p&gt;&lt;em&gt;Socials: &lt;a href=&quot;https://www.linkedin.com/in/s-villa/&quot;&gt;LinkedIn&lt;/a&gt;&lt;/em&gt;&lt;/p&gt;
-
-  &lt;/div&gt;
-&lt;/div&gt;
-
-&lt;h2 id=&quot;questions-about-ols&quot;&gt;Questions about OLS&lt;/h2&gt;
-
-&lt;h3 id=&quot;what-do-you-do-at-ols-what-does-your-day-look-like&quot;&gt;What do you do at OLS? What does your day look like?&lt;/h3&gt;
-
-&lt;p&gt;My work days look very different and that’s what I love about working in OLS. One day I’m focusing on comms and spending time publishing blogs, posting on Slack and social media… Maybe next one I’m preparing training materials and researching new content… and other I’m in meetings all day talking to amazing people and LEARNING A LOT! 
-As community and training lead, I do all this to make sure that OLS training efforts are the best quality and really serve our diversity and inclusion values. I love talking to different people and collaborating with them to improve every bit of work I get out.&lt;/p&gt;
-
-&lt;h3 id=&quot;what-do-you-like-about-the-ols-community-what-makes-it-different&quot;&gt;What do you like about the OLS community? What makes it ‘different’?&lt;/h3&gt;
-
-&lt;p&gt;OLS community is made of people who were humble enough to sign up to improve their own work, make it open and more accessible to others… and who love to collaborate with other people! That’s not something you can find in any community. 
-We have global members with different expertise and backgrounds, who yet speak the same language: a love for research and sustainability to make the world better 🫶&lt;/p&gt;
-
-&lt;h3 id=&quot;how-would-you-like-to-help-people-in-the-ols-community-what-kind-of-help-would-you-like-from-the-ols-community&quot;&gt;How would you like to help people in the OLS community? What kind of help would you like from the OLS community?&lt;/h3&gt;
-
-&lt;p&gt;I would love to help people get the word out about what an amazing work they’re already doing! If you want to write a blog post about your open work… help me to help you! 
-I also enjoy making connections and putting people in touch so they can get the best of each other.&lt;/p&gt;
-
-&lt;h2 id=&quot;questions-about-you-and-your-interest&quot;&gt;Questions about you and your interest&lt;/h2&gt;
-
-&lt;h3 id=&quot;what-skillexpertise-do-you-have-in-the-open-science-world-how-did-you-learn-it&quot;&gt;What skill/expertise do you have in the open science world? How did you learn it?&lt;/h3&gt;
-&lt;p&gt;Efficient collaboration and facilitation. I think I learnt it by practice, one way or another, and they realised how relevant it is in the open science world. I love applying my skills to research and project management and to help others, so… win-win!&lt;/p&gt;
-
-&lt;h3 id=&quot;what-is-a-topic-that-you-care-a-lot-about-why-is-it-important-to-you&quot;&gt;What is a topic that you care a lot about? Why is it important to you?&lt;/h3&gt;
-&lt;p&gt;I care about continuous improvement, whether applying it to yourself, others, projects… anything in life! I think I love being a researcher because it’s the perfect way to improve things while helping yourself and others- so it pairs well with my incapacity to settle ;) 
-I love applying continuous improvement not just as a tangible project management skill, but also as a reflective exercise to see how I can be a better person, a better colleague and a better human in this world.&lt;/p&gt;
-
-&lt;h2 id=&quot;sillyshort-ones&quot;&gt;Silly/short ones&lt;/h2&gt;
-
-&lt;h3 id=&quot;what-was-your-last-impulsive-buy&quot;&gt;What was your last impulsive buy?&lt;/h3&gt;
-
-&lt;p&gt;Colouring mandala book&lt;/p&gt;
-
-&lt;h3 id=&quot;what-is-your-guilty-pleasure&quot;&gt;What is your guilty pleasure?&lt;/h3&gt;
-
-&lt;p&gt;Vanilla ice cream- all day all year long&lt;/p&gt;
-
-&lt;h3 id=&quot;what-is-your-favourite-quote&quot;&gt;What is your favourite quote?&lt;/h3&gt;
-
-&lt;p&gt;‘When you open your mind to the impossible, sometimes you find the truth’ (or really, anything by Walter Bishop in Fringe)&lt;/p&gt;
-
-&lt;h3 id=&quot;what-item-would-you-spend-all-your-money-on&quot;&gt;What item would you spend ALL YOUR money on?&lt;/h3&gt;
-
-&lt;p&gt;Ice cream&lt;/p&gt;
-
-&lt;h3 id=&quot;what-is-your-favourite-movie&quot;&gt;What is your favourite movie?&lt;/h3&gt;
-
-&lt;p&gt;My Neighbour Totoro&lt;/p&gt;
-
-&lt;h3 id=&quot;what-is-your-favourite-rainy-day-activity&quot;&gt;What is your favourite rainy day activity?&lt;/h3&gt;
-
-&lt;p&gt;Watch my Neighbor Totoro while eating vanilla icecream XD&lt;/p&gt;
-
-&lt;h2 id=&quot;deeper-ones&quot;&gt;Deeper ones&lt;/h2&gt;
-
-&lt;h3 id=&quot;what-gets-you-out-of-bed&quot;&gt;What gets you out of bed?&lt;/h3&gt;
-
-&lt;p&gt;My kid, hunger… and the hopes of a new day to have funnnnn!&lt;/p&gt;
-
-&lt;h3 id=&quot;what-do-you-want-to-learn-next-in-life&quot;&gt;What do you want to learn next in life?&lt;/h3&gt;
-
-&lt;p&gt;How to keep doing research and science while nurturing communities.&lt;/p&gt;
-
-&lt;h3 id=&quot;what-makes-you-sad&quot;&gt;What makes you sad?&lt;/h3&gt;
-
-&lt;p&gt;Being 100% honest… hunger and being tired. Otherwise… I’m a pretty optimistic person!&lt;/p&gt;
-
-&lt;h3 id=&quot;what-do-you-like-about-society&quot;&gt;What do you like about society?&lt;/h3&gt;
-
-&lt;p&gt;The power of people and community. When it all goes to shit, people are always there and being human is what gets us out of any mess.&lt;/p&gt;
-</description>
-        <pubDate>Thu, 24 Sep 2026 00:00:00 +0000</pubDate>
-        <link>https://we-are-ols.org//ols-site-preview/1279/posts/2026/09/24/spotlight-sara/</link>
-        <guid isPermaLink="true">https://we-are-ols.org//ols-site-preview/1279/posts/2026/09/24/spotlight-sara/</guid>
         
         
       </item>
