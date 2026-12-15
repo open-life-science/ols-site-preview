@@ -6,8 +6,8 @@
 </description>
     <link>https://we-are-ols.org//ols-site-preview/1280/</link>
     <atom:link href="https://we-are-ols.org//ols-site-preview/1280/feed.xml" rel="self" type="application/rss+xml"/>
-    <pubDate>Tue, 15 Dec 2026 17:40:21 +0000</pubDate>
-    <lastBuildDate>Tue, 15 Dec 2026 17:40:21 +0000</lastBuildDate>
+    <pubDate>Tue, 15 Dec 2026 17:59:36 +0000</pubDate>
+    <lastBuildDate>Tue, 15 Dec 2026 17:59:36 +0000</lastBuildDate>
     <generator>Jekyll v4.3.2</generator>
     
       <item>
@@ -408,11 +408,7 @@
 
 &lt;h1 id=&quot;public-nebula-report&quot;&gt;Public Nebula report&lt;/h1&gt;
 
-&lt;div class=&quot;columns is-mobile is-centered&quot;&gt;
-  &lt;iframe src=&quot;https://zenodo.org/records/25105113&quot; title=&quot;Nebula public report (PDF)&quot; style=&quot;width:100%; height:600px; border:none;&quot; allow=&quot;fullscreen&quot;&gt;&lt;/iframe&gt;
-&lt;/div&gt;
-
-&lt;p&gt;&lt;a href=&quot;https://zenodo.org/records/25105113&quot;&gt;Read or download the Nebula public report on Zenodo&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://zenodo.org/records/25105113&quot;&gt;&lt;strong&gt;Read or download the Nebula public report on Zenodo&lt;/strong&gt;&lt;/a&gt;&lt;/p&gt;
 </description>
         <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
         <link>https://we-are-ols.org//ols-site-preview/1280/posts/2026/12/08/Nebula-wrapup/</link>
